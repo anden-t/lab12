@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "cmath": "cpp",
+        "iostream": "cpp",
+        "ostream": "cpp",
+        "random": "cpp",
+        "new": "cpp",
+        "system_error": "cpp",
+        "array": "cpp"
+    }
+}
